@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "organum" do
-  version "1.4.1"
-  sha256 "bafd6452f5a3d883b735fab0afc091ff0b1728ed8c1f7917812c80d923a8dde1"
+  version "1.4.2"
+  sha256 "8f8e105f0c994a08cb5ab8ab522b4ef7d40700e224639360b35c4150496c013d"
 
   url "https://github.com/UniversalSDK/Organum/releases/download/v#{version}/Organum.dmg"
   name "Organum"
